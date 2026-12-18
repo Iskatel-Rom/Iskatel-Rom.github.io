@@ -1,0 +1,304 @@
+media:
+  input: "assets/uploads"
+  output: "/assets/uploads"
+  categories:
+    - "image"
+    - "document"
+    - "video"
+  rename: "safe"
+content:
+  -
+    name: "site"
+    label: "Сайт и портфолио"
+    type: "file"
+    path: "content/site.json"
+    format: "json"
+    fields:
+      -
+        name: "name"
+        label: "Имя"
+        type: "object"
+        fields:
+          -
+            name: "en"
+            label: "English"
+            type: "string"
+          -
+            name: "ru"
+            label: "Русский"
+            type: "string"
+      -
+        name: "eyebrow"
+        label: "Надпись над именем"
+        type: "object"
+        fields:
+          -
+            name: "en"
+            label: "English"
+            type: "string"
+          -
+            name: "ru"
+            label: "Русский"
+            type: "string"
+      -
+        name: "discipline"
+        label: "Специализация"
+        type: "object"
+        fields:
+          -
+            name: "en"
+            label: "English"
+            type: "string"
+          -
+            name: "ru"
+            label: "Русский"
+            type: "string"
+      -
+        name: "tagline"
+        label: "Главная фраза"
+        type: "object"
+        fields:
+          -
+            name: "en"
+            label: "English"
+            type: "string"
+          -
+            name: "ru"
+            label: "Русский"
+            type: "string"
+      -
+        name: "banner"
+        label: "Баннер"
+        type: "image"
+      -
+        name: "email"
+        label: "Email"
+        type: "string"
+      -
+        name: "telegram"
+        label: "Telegram (полная ссылка)"
+        type: "string"
+      -
+        name: "about"
+        label: "Обо мне"
+        type: "object"
+        fields:
+          -
+            name: "en"
+            label: "English"
+            type: "text"
+          -
+            name: "ru"
+            label: "Русский"
+            type: "text"
+      -
+        name: "tools"
+        label: "Инструменты"
+        type: "text"
+      -
+        name: "availability"
+        label: "Формат работы"
+        type: "object"
+        fields:
+          -
+            name: "en"
+            label: "English"
+            type: "string"
+          -
+            name: "ru"
+            label: "Русский"
+            type: "string"
+      -
+        name: "highlights"
+        label: "Опыт в цифрах"
+        type: "object"
+        list: true
+        fields:
+          -
+            name: "value"
+            label: "Число"
+            type: "object"
+            fields:
+              -
+                name: "en"
+                label: "English"
+                type: "string"
+              -
+                name: "ru"
+                label: "Русский"
+                type: "string"
+          -
+            name: "text"
+            label: "Описание"
+            type: "object"
+            fields:
+              -
+                name: "en"
+                label: "English"
+                type: "text"
+              -
+                name: "ru"
+                label: "Русский"
+                type: "text"
+      -
+        name: "categories"
+        label: "Темы портфолио"
+        type: "object"
+        list: true
+        fields:
+          -
+            name: "id"
+            label: "Код темы (латиницей, например game)"
+            type: "string"
+            required: true
+            pattern: "^[a-z0-9-]+$"
+          -
+            name: "title"
+            label: "Название темы"
+            type: "object"
+            fields:
+              -
+                name: "en"
+                label: "English"
+                type: "string"
+              -
+                name: "ru"
+                label: "Русский"
+                type: "string"
+      -
+        name: "cv"
+        label: "Резюме для скачивания"
+        type: "object"
+        list: true
+        fields:
+          -
+            name: "title"
+            label: "Название"
+            type: "object"
+            fields:
+              -
+                name: "en"
+                label: "English"
+                type: "string"
+              -
+                name: "ru"
+                label: "Русский"
+                type: "string"
+          -
+            name: "language"
+            label: "Язык PDF"
+            type: "string"
+          -
+            name: "file"
+            label: "PDF-файл"
+            type: "file"
+            required: true
+      -
+        name: "projects"
+        label: "Проекты (порядок можно менять)"
+        type: "object"
+        list: true
+        fields:
+          -
+            name: "id"
+            label: "Код проекта (уникальный, латиницей)"
+            type: "string"
+            required: true
+            pattern: "^[a-z0-9-]+$"
+          -
+            name: "visible"
+            label: "Показывать на сайте"
+            type: "boolean"
+            default: true
+          -
+            name: "category"
+            label: "Код темы"
+            type: "string"
+            description: "Введите код из раздела «Темы портфолио»: game, ai, automation, design, research или свой новый код."
+            required: true
+          -
+            name: "year"
+            label: "Год или этап"
+            type: "string"
+          -
+            name: "title"
+            label: "Название проекта"
+            type: "object"
+            fields:
+              -
+                name: "en"
+                label: "English"
+                type: "string"
+              -
+                name: "ru"
+                label: "Русский"
+                type: "string"
+          -
+            name: "summary"
+            label: "Краткое описание"
+            type: "object"
+            fields:
+              -
+                name: "en"
+                label: "English"
+                type: "text"
+              -
+                name: "ru"
+                label: "Русский"
+                type: "text"
+          -
+            name: "role"
+            label: "Мой вклад"
+            type: "object"
+            fields:
+              -
+                name: "en"
+                label: "English"
+                type: "text"
+              -
+                name: "ru"
+                label: "Русский"
+                type: "text"
+          -
+            name: "approach"
+            label: "Подход и инструменты"
+            type: "object"
+            fields:
+              -
+                name: "en"
+                label: "English"
+                type: "text"
+              -
+                name: "ru"
+                label: "Русский"
+                type: "text"
+          -
+            name: "result"
+            label: "Результат и этап"
+            type: "object"
+            fields:
+              -
+                name: "en"
+                label: "English"
+                type: "text"
+              -
+                name: "ru"
+                label: "Русский"
+                type: "text"
+          -
+            name: "cover"
+            label: "Обложка проекта"
+            type: "image"
+          -
+            name: "gallery"
+            label: "Изображения внутри проекта"
+            type: "image"
+            list: true
+          -
+            name: "url"
+            label: "Ссылка на проект или видео (https://...)"
+            type: "string"
+          -
+            name: "file"
+            label: "Файл проекта для скачивания"
+            type: "file"

@@ -1,0 +1,9 @@
+{
+  "name": "roman-skoritchenko-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "check": "node --check app.js && node scripts/check.mjs"
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "name": {
+    "en": "Roman Skoritchenko",
+    "ru": "Роман Скоритченко"
+  },
+  "eyebrow": {
+    "en": "INDEPENDENT THINKING. CONNECTED SYSTEMS.",
+    "ru": "НЕЗАВИСИМОЕ МЫШЛЕНИЕ. СВЯЗАННЫЕ СИСТЕМЫ."
+  },
+  "discipline": {
+    "en": "Game Design · Digital Production · AI & Automation",
+    "ru": "Геймдизайн · Цифровой продакшн · ИИ и автоматизация"
+  },
+  "tagline": {
+    "en": "Designing systems. Creating digital experiences.",
+    "ru": "Проектирую системы. Создаю цифровой опыт."
+  },
+  "banner": "assets/portfolio-banner.png",
+  "email": "Rom.skrit@gmail.com",
+  "telegram": "https://t.me/Eger_ISkatel",
+  "about": {
+    "en": "I work where creative ideas meet structured thinking. My experience spans game concepts and worldbuilding, digital content production, generative AI and workflow automation. I enjoy turning complex ideas into clear systems, useful tools and engaging visual experiences.",
+    "ru": "Работаю на пересечении творчества и системного мышления. Мой опыт — игровые концепции и миры, цифровой контент, генеративный ИИ и автоматизация рабочих процессов. Люблю превращать сложные идеи в понятные системы, полезные инструменты и выразительные визуальные решения."
+  },
+  "tools": "Airtable · Photoshop · Illustrator · After Effects · CorelDRAW · ComfyUI · ChatGPT · Codex",
+  "availability": {
+    "en": "Remote · Full-time · Open to international relocation",
+    "ru": "Удалённо · Полная занятость · Готов к международной релокации"
+  },
+  "highlights": [
+    {
+      "value": {
+        "en": "12",
+        "ru": "12"
+      },
+      "text": {
+        "en": "Team members the Airtable system was designed for. Pilot-tested with 2–3 people.",
+        "ru": "Человек в команде, для которой разработана система Airtable. Пилот — на 2–3 сотрудниках."
+      }
+    },
+    {
+      "value": {
+        "en": "8",
+        "ru": "8"
+      },
+      "text": {
+        "en": "Languages covered by automated translation checks and task creation.",
+        "ru": "Языков в автоматизированной проверке переводов и постановке задач."
+      }
+    },
+    {
+      "value": {
+        "en": "30 / day",
+        "ru": "30 / день"
+      },
+      "text": {
+        "en": "Advertising creatives produced during peak workload periods.",
+        "ru": "Рекламных креативов в периоды пиковой нагрузки."
+      }
+    }
+  ],
+  "categories": [
+    {
+      "id": "game",
+      "title": {
+        "en": "Game Design",
+        "ru": "Геймдизайн"
+      }
+    },
+    {
+      "id": "ai",
+      "title": {
+        "en": "AI Production",
+        "ru": "AI-продакшн"
+      }
+    },
+    {
+      "id": "automation",
+      "title": {
+        "en": "Automation",
+        "ru": "Автоматизация"
+      }
+    },
+    {
+      "id": "design",
+      "title": {
+        "en": "Design",
+        "ru": "Дизайн"
+      }
+    },
+    {
+      "id": "research",
+      "title": {
+        "en": "Products & R&D",
+        "ru": "Продукты и R&D"
+      }
+    }
+  ],
+  "cv": [
+    {
+      "title": {
+        "en": "Master CV",
+        "ru": "Общее резюме"
+      },
+      "language": "EN",
+      "file": "assets/cv/Roman_Skoritchenko_Master_CV_EN.pdf"
+    },
+    {
+      "title": {
+        "en": "Master CV",
+        "ru": "Общее резюме"
+      },
+      "language": "RU",
+      "file": "assets/cv/Roman_Skoritchenko_Master_CV_RU.pdf"
+    },
+    {
+      "title": {
+        "en": "Content Operations",
+        "ru": "Контентные операции"
+      },
+      "language": "EN",
+      "file": "assets/cv/Roman_Skoritchenko_Content_Operations_EN.pdf"
+    },
+    {
+      "title": {
+        "en": "Content Operations",
+        "ru": "Контентные операции"
+      },
+      "language": "RU",
+      "file": "assets/cv/Roman_Skoritchenko_Content_Operations_RU.pdf"
+    }
+  ],
+  "projects": [
+    {
+      "id": "lotum-biome",
+      "visible": true,
+      "category": "game",
+      "year": "2024",
+      "title": {
+        "en": "Lotum Biome",
+        "ru": "Lotum Biome"
+      },
+      "summary": {
+        "en": "An exploration-adventure game concept. From the core loop to a connected world.",
+        "ru": "Концепция исследовательской приключенческой игры: от игрового цикла до целостного мира."
+      },
+      "role": {
+        "en": "Paid project-based collaboration on concept development and pitch preparation. Designed the core loop, mechanics and interconnected game systems.",
+        "ru": "Оплачиваемое проектное сотрудничество на этапе разработки концепции и подготовки к питчу. Прорабатывал игровой цикл, механики и взаимосвязанные системы."
+      },
+      "approach": {
+        "en": "Progression and economy design, world history, narrative, biome concepts and descriptions. Prepared pitch materials, system diagrams and working documents.",
+        "ru": "Проектирование прогрессии и экономики, истории мира, нарратива и биомов. Подготовка материалов для питча, схем систем и рабочих документов."
+      },
+      "result": {
+        "en": "Concept development and pitch preparation. This case describes the design stage, rather than a released game.",
+        "ru": "Разработка концепции и подготовка к питчу. Кейс описывает этап проектирования; выпуск игры не заявляется."
+      },
+      "cover": "",
+      "gallery": [],
+      "url": "",
+      "file": ""
+    },
+    {
+      "id": "airtable-workload",
+      "visible": true,
+      "category": "automation",
+      "year": "2024–2026",
+      "title": {
+        "en": "Airtable · Team workload",
+        "ru": "Airtable · Загрузка команды"
+      },
+      "summary": {
+        "en": "A scalable time-tracking and workload system designed for a 12-person design team.",
+        "ru": "Масштабируемая система учёта времени и загрузки дизайн-команды из 12 человек."
+      },
+      "role": {
+        "en": "Designed and developed a scalable Airtable system for time tracking and workload monitoring.",
+        "ru": "Спроектировал и разработал систему учёта рабочего времени и мониторинга загрузки на Airtable."
+      },
+      "approach": {
+        "en": "Organized production data and automated naming conventions to make team workflows more consistent.",
+        "ru": "Структурировал производственные данные, автоматизировал наименования по заданным правилам."
+      },
+      "result": {
+        "en": "Pilot-tested the time-tracking system with 2–3 team members. The team's daily work also adopted the naming and production-data automations.",
+        "ru": "Провёл пилотное тестирование системы учёта времени на 2–3 сотрудниках. Автоматизации наименований и производственных данных применялись командой на практике."
+      },
+      "cover": "",
+      "gallery": [],
+      "url": "",
+      "file": ""
+    },
+    {
+      "id": "historical-visualization",
+      "visible": true,
+      "category": "ai",
+      "year": "2024–2026",
+      "title": {
+        "en": "History, reimagined",
+        "ru": "История в кадре"
+      },
+      "summary": {
+        "en": "Historical visualization through AI-generated imagery, video and motion design.",
+        "ru": "Визуализация исторических событий: AI-изображения, видео и motion design."
+      },
+      "role": {
+        "en": "Visualized historical events using generated images and video, post-production and animation.",
+        "ru": "Визуализировал исторические события: генерировал изображения и видео, выполнял постобработку и анимацию."
+      },
+      "approach": {
+        "en": "Researched generative models, ComfyUI workflows and alternative content-production tools.",
+        "ru": "Исследовал генеративные модели, ComfyUI-workflows и альтернативные инструменты производства контента."
+      },
+      "result": {
+        "en": "Content production and tool research. Visual examples can be added to this case.",
+        "ru": "Создание контента и исследование инструментов. Визуальные примеры можно добавить в этот кейс."
+      },
+      "cover": "",
+      "gallery": [],
+      "url": "",
+      "file": ""
+    },
+    {
+      "id": "localization",
+      "visible": true,
+      "category": "automation",
+      "year": "2024–2026",
+      "title": {
+        "en": "Localization without the manual checks",
+        "ru": "Локализация без ручных проверок"
+      },
+      "summary": {
+        "en": "Automated translation availability checks and task creation across 8 languages.",
+        "ru": "Автоматизированная проверка переводов и постановка задач на 8 языках."
+      },
+      "role": {
+        "en": "Automated a previously manual process for checking content translation availability.",
+        "ru": "Автоматизировал ранее ручную проверку наличия переводов контента."
+      },
+      "approach": {
+        "en": "Checking translation availability across 8 languages and creating tasks for missing translations.",
+        "ru": "Проверка наличия переводов на 8 языках и автоматическое создание задач на недостающие."
+      },
+      "result": {
+        "en": "The team adopted these automations in its daily work.",
+        "ru": "Разработанные автоматизации применялись командой в повседневной работе."
+      },
+      "cover": "",
+      "gallery": [],
+      "url": "",
+      "file": ""
+    },
+    {
+      "id": "ad-creatives",
+      "visible": true,
+      "category": "design",
+      "year": "2024–2026",
+      "title": {
+        "en": "Digital advertising creatives",
+        "ru": "Рекламные креативы"
+      },
+      "summary": {
+        "en": "Visual concepts and production for mobile apps, Meta Ads and Google Ads.",
+        "ru": "Визуальные концепции и продакшн для мобильных приложений, Meta Ads и Google Ads."
+      },
+      "role": {
+        "en": "Produced advertising and educational content for mobile applications, including original visual concepts.",
+        "ru": "Создавал рекламные и образовательные материалы для мобильных приложений, разрабатывал оригинальные визуальные концепции."
+      },
+      "approach": {
+        "en": "Graphic design and motion production using Photoshop, Illustrator and After Effects. Assets for advertising platforms and in-app placements.",
+        "ru": "Графический дизайн и motion-продакшн в Photoshop, Illustrator и After Effects. Креативы для рекламных площадок и внутренних размещений."
+      },
+      "result": {
+        "en": "Delivered up to 30 advertising creatives per day during peak workload periods.",
+        "ru": "Производил до 30 рекламных креативов в день в периоды пиковой нагрузки."
+      },
+      "cover": "",
+      "gallery": [],
+      "url": "",
+      "file": ""
+    },
+    {
+      "id": "pda-platform",
+      "visible": true,
+      "category": "research",
+      "year": "R&D",
+      "title": {
+        "en": "PDA · Roleplaying platform",
+        "ru": "PDA · Платформа для ролевых проектов"
+      },
+      "summary": {
+        "en": "Functional architecture, game systems and user journeys for an independent digital product.",
+        "ru": "Функциональная структура, игровые системы и пользовательские сценарии цифрового продукта."
+      },
+      "role": {
+        "en": "Independent product development: functional architecture and interaction between modules.",
+        "ru": "Самостоятельная разработка продукта: проектирование функциональной структуры и взаимодействия модулей."
+      },
+      "approach": {
+        "en": "Game systems, user scenarios, technical research, functional requirements, documentation and AI-assisted development.",
+        "ru": "Игровые системы, пользовательские сценарии, исследование технических решений, функциональные требования, документация и разработка с помощью ИИ."
+      },
+      "result": {
+        "en": "Independent product development and technical exploration. A released production platform is not claimed.",
+        "ru": "Самостоятельная разработка продукта и исследование технических решений. Выпуск готовой платформы не заявляется."
+      },
+      "cover": "",
+      "gallery": [],
+      "url": "",
+      "file": ""
+    }
+  ]
+}

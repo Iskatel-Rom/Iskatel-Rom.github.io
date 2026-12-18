@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171819">
+  <meta name="description" content="Roman Skoritchenko — Game Design, Digital Production, AI & Automation. Selected projects, experience and downloadable CV.">
+  <title>Roman Skoritchenko — Portfolio</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#projects">Skip to projects</a>
+  <main class="shell">
+    <header class="hero">
+      <div class="cover"><img id="banner" src="assets/portfolio-banner.png" alt="" width="2172" height="724"><span class="cover-label">ROMAN / PORTFOLIO</span></div>
+      <div class="intro"><div class="eyebrow" id="eyebrow">INDEPENDENT THINKING. CONNECTED SYSTEMS.</div><h1 id="name">Roman Skoritchenko</h1><p class="discipline" id="discipline">Game Design · Digital Production · AI & Automation</p><p class="tagline" id="tagline">Designing systems. Creating digital experiences.</p></div>
+      <nav class="navigation" aria-label="Main navigation">
+        <div class="nav-links"><a href="#about" data-i18n="about">About me</a><a href="#cv" data-i18n="cv">Curriculum Vitae</a><a href="#contact" data-i18n="contact">Contact</a></div>
+        <div class="language" role="group" aria-label="Language"><button type="button" data-language="en" aria-pressed="true">EN</button><span aria-hidden="true">/</span><button type="button" data-language="ru" aria-pressed="false">RU</button></div>
+      </nav>
+    </header>
+    <section class="projects section" id="projects" aria-labelledby="projects-title"><div class="section-heading"><h2 id="projects-title" data-i18n="projects">Selected Projects</h2><span class="section-number">01 /</span></div><div class="filters" id="filters" role="group" aria-label="Project categories"></div><p class="sr-only" id="project-status" aria-live="polite"></p><div class="project-grid" id="project-grid"></div><p class="empty-state" id="empty-state" hidden></p></section>
+    <section class="section about" id="about" aria-labelledby="about-title"><div class="section-heading"><h2 id="about-title" data-i18n="about">About me</h2><span class="section-number">02 /</span></div><div class="about-layout"><p class="about-lead" id="about-text"></p><div><p class="small-label" data-i18n="tools">SELECTED TOOLS</p><p class="tools" id="tools"></p><p class="availability" id="availability"></p></div></div><div class="highlights" id="highlights"></div></section>
+    <section class="section" id="cv" aria-labelledby="cv-title"><div class="section-heading"><h2 id="cv-title" data-i18n="cv">Curriculum Vitae</h2><span class="section-number">03 /</span></div><p class="section-description" data-i18n="cvIntro">Choose the version that fits your role. PDF, ready to download.</p><div class="cv-grid" id="cv-grid"></div></section>
+    <section class="section contact" id="contact" aria-labelledby="contact-title"><p class="small-label" data-i18n="next">HAVE SOMETHING IN MIND?</p><h2 id="contact-title" data-i18n="letsTalk">Let's make it work.</h2><a class="email" id="email" href="mailto:Rom.skrit@gmail.com">Rom.skrit@gmail.com <span aria-hidden="true">↗</span></a><a class="telegram" id="telegram" href="https://t.me/Eger_ISkatel" target="_blank" rel="noopener noreferrer">Telegram ↗</a></section>
+    <footer><span>© <span id="year"></span> Roman Skoritchenko</span><a href="#" data-i18n="back">Back to top ↑</a></footer>
+    <p id="load-error" role="alert" hidden></p><noscript>Please enable JavaScript to view projects. CV files are available in <a href="assets/cv/">assets/cv</a>. Contact: <a href="mailto:Rom.skrit@gmail.com">Rom.skrit@gmail.com</a>.</noscript>
+  </main>
+  <dialog id="project-dialog" aria-labelledby="dialog-title"><div class="dialog-header"><span class="small-label" id="dialog-category"></span><button type="button" id="close-dialog" aria-label="Close project">×</button></div><div id="dialog-cover"></div><div class="dialog-content"><p class="small-label" id="dialog-kicker"></p><h2 id="dialog-title"></h2><p id="dialog-summary"></p><div id="dialog-sections"></div><div id="dialog-gallery"></div><div id="dialog-links"></div></div></dialog>
+</body>
+</html>
